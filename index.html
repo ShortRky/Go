@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Go Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Go Game</h1>
+    <div id="controls">
+        <button id="localBtn">Local 2-Player</button>
+        <button id="botBtn">Play vs Bot</button>
+        <span id="turnInfo"></span>
+    </div>
+    <div id="scoreBoard">
+        <span id="blackScore">Black: 0</span>
+        <span id="whiteScore" style="margin-left:30px;">White: 0</span>
+    </div>
+    <canvas id="goBoard" width="800" height="800"></canvas>
+    <div id="gameStatus"></div>
+    <script src="script.js"></script>
+</body>
+</html>
